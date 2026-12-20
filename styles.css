@@ -560,13 +560,13 @@ h2 em {
 html.js-ready .hero-anim {
   opacity: 0;
   transform: translateY(22px);
-  animation: heroFadeUp 0.85s var(--ease-out) forwards;
+  animation: heroFadeUp 1.45s var(--ease-out) forwards;
   animation-delay: var(--delay, 0ms);
 }
 
 html.js-ready .hero-anim .eyebrow-line {
   transform: scaleX(0);
-  animation: lineDraw 0.7s var(--ease-out) 0.15s forwards;
+  animation: lineDraw 1.2s var(--ease-out) 0.25s forwards;
 }
 
 html.js-ready h1.hero-anim {
@@ -577,23 +577,23 @@ html.js-ready h1.hero-anim {
 
 html.js-ready h1 .line-wrap:nth-child(1) .line-inner {
   transform: translateY(108%);
-  animation: lineRise 0.9s var(--ease-out) 0.08s forwards;
+  animation: lineRise 1.45s var(--ease-out) 0.18s forwards;
 }
 
 html.js-ready h1 .line-wrap:nth-child(2) .line-inner {
   transform: translateY(108%);
-  animation: lineRise 0.9s var(--ease-out) 0.2s forwards;
+  animation: lineRise 1.45s var(--ease-out) 0.42s forwards;
 }
 
 html.js-ready .hero-visual.hero-anim {
   opacity: 0;
   transform: translateY(24px) scale(0.97);
-  animation: heroVisualIn 1s var(--ease-out) 0.12s forwards;
+  animation: heroVisualIn 1.65s var(--ease-out) 0.28s forwards;
 }
 
 html.js-ready .hero-visual.hero-anim .hero-frame img {
   transform: scale(1.09);
-  animation: heroImageSettle 1.3s var(--ease-out) 0.12s forwards;
+  animation: heroImageSettle 2.2s var(--ease-out) 0.28s forwards;
 }
 
 /* Intro Strip */
